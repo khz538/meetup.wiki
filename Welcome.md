@@ -24,33 +24,27 @@ MeetUs is a clone of Meetup.
 * Get a list of the members in a group
 * Remove a member
 
-## Redux State Shape
+## Store Shape
 ```
 store = {
     session: {},
-    events: {
-        eventId: {
-            eventData,
-            groupId: "groupType string", //this is categoryId in the db schema image
-            user: {user who is hosting event},
-            venue: {
-                venueData
-            }
-        optionalOrderedList: []
-        },
-    rsvps: {
-        rsvpId: {
-            rsvpData,
-            user: {userData},
-            event: {eventData}
-        },
-        optionalOrderedList: []
-        },
     groups: {
         normalizedGroupData,
         users: {normalizedUserData},
         events: {normalizedEventData},
-        optionalOrderedList: []
-        }
+        optionalOrderedList: [],
+        },
+    members: {
+        memberId: {
+            memberData,
+            user: {userData},
+            group: {groupData}
+        },
+        optionalOrderedList: [],
+    },
+    users: {
+        userId: {userData},
+        optionalOrderedList: [],
+    },
 }
 ```
