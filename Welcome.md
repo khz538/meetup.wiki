@@ -8,6 +8,10 @@ MeetUs is a clone of Meetup.
 
 ## Features
 
+### Log In
+* Users can sign up, log in, and log out
+* Users must log in to use certain features
+
 ### Groups
 * Create a group.
 * Update a group.
