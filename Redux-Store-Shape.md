@@ -1,4 +1,3 @@
-## Store Shape
 ```
 store = {
     session: {},
