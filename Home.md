@@ -1,4 +1,4 @@
-# Welcome to the Wiki!
+## Wiki
 ***
 ### [API Routes](https://github.com/khz538/meetup/wiki/API-Routes)
 ***
