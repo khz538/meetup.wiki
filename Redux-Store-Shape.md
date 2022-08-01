@@ -1,15 +1,15 @@
 ```
 store = {
-    session: {},
+    session: {
+        user: {UserData},
+    },
     groups: {
-        normalizedGroupData,
-        users: {normalizedUserData},
-        events: {normalizedEventData},
+        normalisedGroupData,
         optionalOrderedList: [],
         },
     events: {
         eventId: {
-            eventData,
+            normalisedEventData,
             groupId: "groupType string", //this is categoryId in the db schema image
             user: {user who is hosting event},
             venue: {
@@ -17,10 +17,6 @@ store = {
             }
         optionalOrderedList: []
         },
-    },
-    users: {
-        userId: {userData},
-        optionalOrderedList: [],
     },
 }
 ```
