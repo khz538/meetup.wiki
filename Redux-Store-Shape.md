@@ -1,20 +1,52 @@
 ```
 store = {
     session: {
-        user: {UserData},
+        user: {
+          id,
+          username,
+          firstName,
+          lastName,
+          email,
+          token,
+        },
     },
     groups: {
-        normalisedGroupData,
+        id: {
+          id,
+          organizerId,
+          name,
+          about,
+          type,
+          private,
+          city,
+          state,
+          numMembers,
+          previewImage,
+          Images,
+          Organizer,
+          Events,
+          Members,
+        },
         optionalOrderedList: [],
         },
     events: {
         eventId: {
-            normalisedEventData,
-            groupId: "groupType string", //this is categoryId in the db schema image
-            user: {user who is hosting event},
-            venue: {
-                venueData
-            }
+            id: {
+              id,
+              groupId,
+              venueId,
+              name,
+              description,
+              type,
+              capacity,
+              startDate,
+              numAttending,
+              previewImage,
+              Venue,
+              Group,
+              EventAttendees,
+              Images,
+            },
         optionalOrderedList: []
         },
     },
